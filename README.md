@@ -1,64 +1,18 @@
-# Hi, I'm Amir 👋
+# Amir Mirzaev · Web Designer & Webflow Developer
 
-### UI/UX Designer & Web Developer
+I design and build responsive websites for service businesses and software teams. I also turn Figma designs into Webflow sites and build custom search and comparison tools in React.
 
-I design and build modern, responsive websites for businesses, startups and service companies.
+## Explore four website concepts
 
-Open to freelance projects, remote opportunities and international collaborations.
+| Live demo | What to try |
+| --- | --- |
+| [Northline Engineering ↗](https://northline-engineering.vercel.app) | **Engineering & construction** · Explore the firm's services, then see how a prospective client can start a project inquiry. |
+| [Aether AI ↗](https://aether-ai-d31cd8.webflow.io) | **AI & SaaS** · Compare plans and open the demo request form to see the sign-up flow in Webflow. |
+| [BrightSmile Dental ↗](https://austin-brightsmile-dental.vercel.app) | **Dental care** · Find a treatment and walk through the appointment request on a phone. |
+| [Maréa Real Estate ↗](https://marea-real-estate.vercel.app) | **Real estate · In development** · Filter Miami listings, locate homes on the map and compare properties side by side. |
 
-## Selected Projects
+## Work with me
 
-### 01 — Northline Engineering
-Corporate website concept for engineering and construction companies.
+Available for new websites, redesigns and Figma-to-Webflow builds. For a project estimate, share your current site if you have one, what visitors should be able to do and your target launch date.
 
-**Technologies:** React · TypeScript · Tailwind CSS
-
-[View Live Website](https://northline-engineering.vercel.app)
-
----
-
-### 02 — Aether AI
-Modern AI SaaS website with premium dark design, responsive layouts and interactive components.
-
-**Technologies:** Figma · Webflow
-
-[View Live Website](https://aether-ai-d31cd8.webflow.io)
-
----
-
-### 03 — BrightSmile Dental
-Professional dental clinic website concept with service pages and an appointment request interface.
-
-**Technologies:** React · TypeScript · Tailwind CSS
-
-[View Live Website](https://austin-brightsmile-dental.vercel.app)
-
----
-
-### 04 — Maréa Real Estate
-Luxury real estate platform with property search, interactive maps, filters and comparison tools.
-
-**Status:** Work in progress
-
-**Technologies:** React · TypeScript · Vite · Leaflet
-
-[View Live Website](https://marea-real-estate.vercel.app)
-
-## Skills & Technologies
-
-- UI/UX Design & Figma
-- Webflow Development
-- React & TypeScript
-- HTML, CSS & Tailwind CSS
-- Responsive Web Design
-- GitHub & Vercel
-
-## Let's Work Together
-
-Available for website design, development and redesign projects.
-
-Focused on clean design, usability and business goals.
-
----
-
-© 2026 Amir · Design & Development Portfolio
+**Design & development** · Figma · Webflow · React · TypeScript · Tailwind CSS · Vite · Leaflet · HTML · CSS · GitHub · Vercel
