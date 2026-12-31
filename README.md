@@ -1,21 +1,30 @@
-# Amir Mirzaev · Web Designer & Webflow Developer
+# Amir Mirzaev
+**UI/UX Web Designer & Webflow Developer · Figma to Webflow · React**
 
-I design and build responsive websites for service businesses and software teams. I also turn Figma designs into Webflow sites and build custom search and comparison tools in React.
+I design and build responsive websites for service businesses and software teams. I turn Figma designs into Webflow sites and build interactive maps, search filters and comparison tools in React.
 
-[View my design portfolio on Behance](https://www.behance.net/amirwebdesigner)
+[View my portfolio on Behance](https://www.behance.net/amirwebdesigner) · [Discuss a project](#contact)
 
-## Five website concepts
+## Selected work
 
-| Project | What to explore |
-| --- | --- |
-| [Northline Engineering ↗](https://northline-engineering.vercel.app) | **Engineering & construction** · Explore the firm's services, then see how a prospective client can start a project inquiry. |
-| [Aether AI ↗](https://aether-ai-d31cd8.webflow.io) | **AI & SaaS** · Compare plans and open the demo request form to see the sign-up flow in Webflow. |
-| [BrightSmile Dental ↗](https://austin-brightsmile-dental.vercel.app) | **Dental care** · Find a treatment and walk through the appointment request on a phone. |
-| NordAir · Private preview | **Heating & cooling** · A homeowner can check ZIP code coverage, estimate costs, compare maintenance plans and request a visit. |
-| [Maréa Real Estate ↗](https://marea-real-estate.vercel.app) | **Miami real estate** · Search 72 sample homes on the map, compare listings and use Boat Fit to check dock length, water depth and bridge clearance. |
+These five independent concepts show how visitors can explore a service, compare options or request an appointment.
 
-## Work with me
+| Project | What to try | Design |
+| --- | --- | --- |
+| [Northline Engineering](https://northline-engineering.vercel.app) | Browse engineering case studies and start a quote request. | [Case study](https://www.behance.net/gallery/260652049/Northline-Engineering-Corporate-Website-Design) |
+| [Aether AI](https://aether-ai-d31cd8.webflow.io) | Compare SaaS plans and open the trial form in Webflow. | [Case study](https://www.behance.net/gallery/260652045/Aether-AI-SaaS-Website-Design-Webflow-Development) |
+| [BrightSmile Dental](https://austin-brightsmile-dental.vercel.app) | Choose a dental treatment and follow the appointment flow on mobile. | [Case study](https://www.behance.net/gallery/260652047/BrightSmile-Dental-Clinic-Website-Design) |
+| NordAir | See the HVAC estimate calculator, visit requests and maintenance plans. | [Case study](https://www.behance.net/gallery/260743819/NordAir-HVAC-Website-Design-Online-Booking) |
+| [Maréa Miami](https://marea-real-estate.vercel.app) | Search 72 sample homes, compare listings on the map and check dock compatibility with Boat Fit. | [Case study](https://www.behance.net/gallery/260651473/Mara-Miami-Real-Estate-Search-Boat-Fit) |
 
-Available for new websites, redesigns and Figma-to-Webflow builds. For a project estimate, share your current site if you have one, what visitors should be able to do and your target launch date.
+**Try Boat Fit** · Enter a length of 35 ft, a draft of 3 ft and a height of 12 ft in [Maréa](https://marea-real-estate.vercel.app/#boat). Explore the five matching sample homes and compare their dock details.
 
-**Design & development** · Figma · Webflow · React · TypeScript · Tailwind CSS · Vite · Leaflet · HTML · CSS · GitHub · Vercel
+## Tools
+
+- **Design and no-code** · Figma, Webflow
+- **Frontend** · React, TypeScript, HTML, CSS, Tailwind CSS, Leaflet
+- **Build and deployment** · Vite, GitHub, Vercel
+
+## Contact
+
+Available for remote projects, redesigns and Figma-to-Webflow builds. [Message me on Behance](https://www.behance.net/amirwebdesigner) with your website, what visitors should be able to do and your preferred launch date.
